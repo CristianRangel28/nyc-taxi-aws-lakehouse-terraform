@@ -1,0 +1,27 @@
+# Entornos virtuales y caches de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Terraform (estado, secretos y plugins descargados)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.terraform.lock.hcl
+
+# Variables de entorno, credenciales y datos locales descargados
+.env
+*.pem
+*.csv
+*.parquet
+
+# Archivos de sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
